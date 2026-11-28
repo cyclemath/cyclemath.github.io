@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyclemath.github.io/sitemap.xml
